@@ -1,7 +1,7 @@
 <a id="readme-top"></a>
 
 <h1 align="center">
-  <a href="https://github.com/sagieinav/edu-vetrinator-game-android"><img src="https://github.com/user-attachments/assets/f40e2544-97ac-4f3d-ba43-0545080cc45d" alt="Logo" width="200"></a>
+  <a href="https://github.com/sagieinav/android-vetrinator-game"><img src="https://github.com/user-attachments/assets/f40e2544-97ac-4f3d-ba43-0545080cc45d" alt="Logo" width="200"></a>
   <br>
   George The Vetrinator
   <br>
@@ -11,10 +11,6 @@
 	<b>An educational Android arcade game featuring dynamic obstacle avoidance, sensor-based controls, and pixel-art aesthetics.</b>
 </p>
 <p align="center">
-	<a href="https://github.com/sagieinav/edu-vetrinator-game-android/issues">Report Bug</a>
-	•
-	<a href="https://github.com/sagieinav/edu-vetrinator-game-android/issues">Request Feature</a>
-	•
 	<a href="#demonstration">View Demo</a>
 </p>
 
@@ -24,7 +20,6 @@
     <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
     <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android" />
     <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat&logo=googlemaps&logoColor=white" alt="Google Maps" />
-    <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License" />
   </p>
 
 ## About The Project
@@ -68,7 +63,7 @@ https://github.com/user-attachments/assets/f19ff3dd-2ea1-4fd9-8e2f-d1c5bf54c58e
 - **Persistent Leaderboard**: Tracks the top 10 scores locally using SharedPreferences, recording player names, scores, and physical locations.
 - **Location Services**: Integrated Google Maps API to visualize exactly where high scores were achieved.
 - **Optimized MVC Architecture**: Implements a clean separation between data entities, game logic, and UI controllers.
-- **Advanced Asset Loading**: Utilizes **Glide** and a custom **SignalImageLoader** for high-performance bitmap management.
+- **Advanced Asset Loading**: Utilizes **Glide** behind a custom **ImageLoader** service for high-performance bitmap management.
 - **Haptic Feedback**: Intelligent vibration patterns and visual indicators synchronized with game events (collisions, boosts, collections).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -80,14 +75,15 @@ The project utilizes a feature-layered package structure to separate concerns an
 
 **data** # Data persistence (Local Repository, SharedPreferences)  
 **interfaces** # Shared callbacks and listener interfaces  
-**logic** # Business logic (GameManager, Audio, Sensors, Haptics)  
-**model** # Domain entities (Player, Obstacle, Record) and Enums  
+**logic** # Game logic (GameManager)  
+**model** # Domain entities (Player, Entity, ScoreRecord) and Enums  
+**services** # App-provided services (Audio, Tilt sensor, Vibration, Location, Timer, ImageLoader)  
 **ui** # View & Controller Layers  
 ... **adapters** # RecyclerView adapters for Leaderboards  
 ... **game** # Game engine, Fragments (Game Over, Register), and Grid Renderer  
 ... **home** # Main Menu and Settings View logic  
 ... **leaderboards** # Map and Scoreboard Fragment implementations  
-**utilities** # Global Constants, Navigation Helpers, and ImageLoader  
+**utilities** # Global Constants and Navigation Helpers  
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -100,7 +96,7 @@ The project utilizes a feature-layered package structure to separate concerns an
 * **Min SDK**: 26
 
 ### Installation
-1. Clone the repo: `git clone https://github.com/sagieinav/edu-vetrinator-game-android.git`
+1. Clone the repo: `git clone https://github.com/sagieinav/android-vetrinator-game.git`
 2. Open the project in Android Studio.
 3. Add your Google Maps API Key to your `local.properties` or manifest.
 
@@ -116,6 +112,9 @@ The project utilizes a feature-layered package structure to separate concerns an
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Roadmap
+
+<details>
+<summary>All planned features are done (click to expand)</summary>
 
 - [x] App icon
 - [x] Game grid improvements
@@ -155,16 +154,6 @@ The project utilizes a feature-layered package structure to separate concerns an
 - [x] Change external custom callbacks from functions to inner interfaces
 - [x] Implement Glide and ImageLoader for loading images
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-## Contributors
-
-<div align="center">
-	<a href="https://github.com/sagieinav/edu-vetrinator-game-android/graphs/contributors">
-	<img src="https://contrib.rocks/image?repo=sagieinav/edu-vetrinator-game-android" alt="contrib.rocks image" />
-	</a>
-	</br>
-	Sagi Einav
-</div>
+</details>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

@@ -1,19 +1,56 @@
-*.iml
-.gradle
-.kotlin
-*/build
-/build
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/captures
-.externalNativeBuild
-.cxx
+# Gradle / Kotlin build output
+.gradle/
+.kotlin/
+build/
+**/build/
+!**/src/**/build/
+.gradletasknamecache
+gradle-app.setting
+*.class
+
+# Keep the Gradle wrapper (*.jar is ignored below)
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Local config and secrets (MAPS_API_KEY lives in local.properties)
 local.properties
-edu-vetrinator-game-android.md
+google-services.json
+*.jks
+*.keystore
+
+# Android build artifacts
+*.apk
+*.aab
+output-metadata.json
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Packages
+*.jar
+*.zip
+*.tar.gz
+
+# Android Studio: shared project config in .idea/ stays tracked, per-user files are ignored
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetDropDown.xml
+.idea/render.experimental.xml
+
+# Logs and crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS
+.DS_Store
+
+# Obsidian vault docs (symlinked from the vault)
 _doc
+edu-vetrinator-game-android.md
