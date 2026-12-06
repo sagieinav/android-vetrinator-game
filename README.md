@@ -71,19 +71,22 @@ https://github.com/user-attachments/assets/f19ff3dd-2ea1-4fd9-8e2f-d1c5bf54c58e
 
 
 ## Structure
-The project utilizes a feature-layered package structure to separate concerns and improve maintainability:
+The project utilizes a feature-layered package structure to separate concerns and improve maintainability.
 
-**data** # Data persistence (Local Repository, SharedPreferences)  
-**interfaces** # Shared callbacks and listener interfaces  
-**logic** # Game logic (GameManager)  
-**model** # Domain entities (Player, Entity, ScoreRecord) and Enums  
-**services** # App-provided services (Audio, Tilt sensor, Vibration, Location, Timer, ImageLoader)  
-**ui** # View & Controller Layers  
-... **adapters** # RecyclerView adapters for Leaderboards  
-... **game** # Game engine, Fragments (Game Over, Register), and Grid Renderer  
-... **home** # Main Menu and Settings View logic  
-... **leaderboards** # Map and Scoreboard Fragment implementations  
-**utilities** # Global Constants and Navigation Helpers  
+```
+georgethevetrinator/
+├── data/           # Persistence: ScoreRepository, SharedPreferences
+├── interfaces/     # Shared callbacks and listeners
+├── logic/          # GameManager: game rules and state
+├── model/          # Entities (Player, Entity, ScoreRecord) and enums
+├── services/       # App-provided: Audio, Tilt, Vibration, Location, Timer, ImageLoader
+├── ui/
+│   ├── adapters/       # RecyclerView adapter for the leaderboard
+│   ├── game/           # GameActivity, grid renderer, Game Over / Register fragments
+│   ├── home/           # Main menu and settings
+│   └── leaderboards/   # High-scores list and map fragments
+└── utilities/      # Constants, navigation helpers
+```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
