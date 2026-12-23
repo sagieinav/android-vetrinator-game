@@ -1,17 +1,14 @@
 <a id="readme-top"></a>
 
-<h1 align="center">
-  <a href="https://github.com/sagieinav/android-vetrinator-game"><img src="https://github.com/user-attachments/assets/f40e2544-97ac-4f3d-ba43-0545080cc45d" alt="Logo" width="200"></a>
-  <br>
-  George The Vetrinator
-  <br>
-</h1>
+<p align="center">
+  <img src="docs/media/cover.png" alt="George The Vetrinator" width="100%">
+</p>
 
 <p align="center">
-	<b>An educational Android arcade game featuring dynamic obstacle avoidance, sensor-based controls, and pixel-art aesthetics.</b>
+  <b>An educational Android arcade game featuring dynamic obstacle avoidance, sensor-based controls, and pixel-art aesthetics.</b>
 </p>
 <p align="center">
-	<a href="#demonstration">View Demo</a>
+  <a href="#showcase">Showcase</a> · <a href="#demonstration">View Demo</a>
 </p>
 
 ---
@@ -30,21 +27,17 @@ The game is built using Kotlin in Android Studio and features a custom grid-base
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
-## Screenshots
-<div align="center">
-  <table style="width:100%">
-    <tr>
-      <td align="center"><img src="https://github.com/user-attachments/assets/c0938090-77f7-474e-b32f-505f1eca87cd" width="250" /></td>
-      <td align="center"><img src="https://github.com/user-attachments/assets/1e3a4f45-2820-4dd4-940c-0cdb2347c532" width="250" /></td>
-      <td align="center"><img src="https://github.com/user-attachments/assets/b5edb66e-ac11-47c2-9f8e-7df00271c3c0" width="250" /></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="https://github.com/user-attachments/assets/d8f87b80-b631-42f6-bb59-79f3644fe6cd" width="250" /></td>
-      <td align="center"><img src="https://github.com/user-attachments/assets/1b0f458d-1d34-45c3-9409-d338e2f41dba" width="250" /></td>
-      <td align="center"><img src="https://github.com/user-attachments/assets/8f33fb8d-d527-4f32-8de6-0e71494e6dc1" width="250" /></td>
-    </tr>
-  </table>
-</div>
+## Showcase
+
+<p align="center">
+  <img src="docs/media/01.png" alt="5-Lane Pixel Arcade" width="32%">
+  <img src="docs/media/02.png" alt="Modes and Controls" width="32%">
+  <img src="docs/media/03.png" alt="Persistent Leaderboard" width="32%">
+  <br>
+  <img src="docs/media/04.png" alt="Location Services" width="32%">
+  <img src="docs/media/05.png" alt="Instant Score Saving" width="32%">
+  <img src="docs/media/06.png" alt="Retro Pixel Art Home" width="32%">
+</p>
 
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

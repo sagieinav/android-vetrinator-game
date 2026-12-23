@@ -52,5 +52,5 @@ replay_pid*
 .DS_Store
 
 # Obsidian vault docs (symlinked from the vault)
-_doc
 edu-vetrinator-game-android.md
+_vault
